@@ -1,0 +1,15 @@
+{
+  "short_name": "Weather App",
+  "name": "Create React App Sample",
+  "icons": [
+    {
+      "src": "logo-sun-cloud.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
